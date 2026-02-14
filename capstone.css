@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.card.large {
+    width: 600px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 60px;
+}
+
+.primary-btn {
+    background-color: #1aa6a6;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.secondary-btn {
+    background-color: #1aa6a6;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.events {
+    display: flex;
+    gap: 15px;
+}
+
+.event-box {
+    background: #e6e6e6;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete {
+    color: red;
+    cursor: pointer;
+}
+
+.date {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.tag {
+    background: #1aa6a6;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.desc {
+    margin-top: 8px;
+    font-size: 14px;
+}

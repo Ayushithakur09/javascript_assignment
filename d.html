@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Manager</title>
+    <link rel="stylesheet" href="d.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Side : Add Event -->
+    <div class="card">
+        <h2>Add New Event</h2>
+
+        <label>Event Title</label>
+        <input type="text" placeholder="Enter title">
+
+        <label>Event Date</label>
+        <input type="date">
+
+        <label>Category</label>
+        <select>
+            <option>Conference</option>
+            <option>Meeting</option>
+            <option>Personal</option>
+        </select>
+
+        <label>Description</label>
+        <textarea placeholder="Description"></textarea>
+
+        <button class="primary-btn">Add Event</button>
+    </div>
+
+    <!-- Right Side : My Events -->
+    <div class="card large">
+        <h2>My Events</h2>
+
+        <div class="top-buttons">
+            <button class="secondary-btn">Clear All Events</button>
+            <button class="secondary-btn">Add Sample Events</button>
+        </div>
+
+        <div class="events">
+
+            <div class="event-box">
+                <div class="event-header">
+                    <h3>Idea 20</h3>
+                    <span class="delete">✖</span>
+                </div>
+                <p class="date">📅 2026-01-16</p>
+                <span class="tag">Meeting</span>
+                <p class="desc">very important</p>
+            </div>
+
+            <div class="event-box">
+                <div class="event-header">
+                    <h3>Aman</h3>
+                    <span class="delete">✖</span>
+                </div>
+                <p class="date">📅 2026-01-09</p>
+                <span class="tag">Meeting</span>
+                <p class="desc">fdgdg</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
